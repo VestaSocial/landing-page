@@ -107,7 +107,7 @@
     "heading": "Tasarımdan itibaren GDPR. <em class=\"text-accent not-italic\"><span class=\"italic\">Verilerin, yalnızca senin.</span></em>",
     "subline": "Vesta bağımsızdır, aile tarafından finanse edilir ve uzun vade için kurulmuştur.",
     "items": [
-      { "term": "Veriler AB'de barındırılır", "desc": "Ailenin verileri AB'deki veri merkezlerinde tutulur." },
+      { "term": "Veriler AB'de saklanır", "desc": "Ailenin verileri AB'deki veri merkezlerinde saklanır." },
       { "term": "Hanenle sınırlı", "desc": "Yalnızca davet ettiğin kişiler görebilir." },
       { "term": "Asla satılmaz ya da işlenmez", "desc": "Başkasının modellerini eğitmek için asla kullanılmaz." },
       { "term": "Üçüncü taraf izleyici yok", "desc": "Etkinliğin hanenin içinde kalır, internette asla takip edilmez." }
@@ -149,7 +149,7 @@
       },
       {
         "q": "Ailemin verileri güvende olacak mı?",
-        "a": "Evet. Vesta, temelinde GDPR ile kuruludur; veriler AB'de barındırılır, üçüncü taraf takibi yoktur ve verilerin satılmaz. Hanenin verileri hanenle sınırlıdır ve istediğin zaman dışa aktarabilir ya da silebilirsin."
+        "a": "Evet. Vesta, temelinde GDPR ile kuruludur: verilerin AB'deki veri merkezlerinde saklanır, üçüncü taraf takibi yoktur ve verilerin satılmaz. Yapay zekâ özellikleri, bir veri işleme sözleşmesi kapsamında ABD'de OpenAI tarafından işlenir ve OpenAI senin verilerini kendi modellerini eğitmek için kullanmaz. Hanenin verileri hanenle sınırlıdır ve istediğin zaman dışa aktarabilir ya da silebilirsin."
       },
       {
         "q": "Teknolojiye pek yatkın olmayan yaşlı akrabalar ne olacak?",

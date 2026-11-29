@@ -106,7 +106,7 @@
     "heading": "GDPR by design. <em class=\"text-accent not-italic\"><span class=\"italic\">Your data, yours alone.</span></em>",
     "subline": "Vesta is independent, family-funded, and built for the long term.",
     "items": [
-      { "term": "EU data residency", "desc": "Your family's data lives in EU data centres." },
+      { "term": "Stored in the EU", "desc": "Your family's data is stored in EU data centres." },
       { "term": "Scoped to your household", "desc": "Only the people you invite can see it." },
       { "term": "Never sold or mined", "desc": "Never used to train someone else's models." },
       { "term": "No third-party trackers", "desc": "Your activity stays inside your household, never followed across the web." }
@@ -148,7 +148,7 @@
       },
       {
         "q": "Will my family's data be safe?",
-        "a": "Yes. Vesta is GDPR-native, with EU data residency, no third-party tracking, and no selling of your data. Your household's data is scoped to your household, and you can export or delete it at any time."
+        "a": "Yes. Vesta is GDPR-native: your data is stored in EU data centres, with no third-party tracking and no selling of your data. AI features are processed by OpenAI in the US, under a data processing agreement, and OpenAI doesn't use your data to train its models. Your household's data is scoped to your household, and you can export or delete it at any time."
       },
       {
         "q": "What about elderly relatives who aren't tech-savvy?",

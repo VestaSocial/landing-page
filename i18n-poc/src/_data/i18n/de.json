@@ -107,7 +107,7 @@
     "heading": "DSGVO by design. <em class=\"text-accent not-italic\"><span class=\"italic\">Deine Daten, nur deine.</span></em>",
     "subline": "Vesta ist unabhängig, familienfinanziert und für die lange Sicht gebaut.",
     "items": [
-      { "term": "Datenspeicherung in der EU", "desc": "Die Daten deiner Familie liegen in Rechenzentren in der EU." },
+      { "term": "In der EU gespeichert", "desc": "Die Daten deiner Familie werden in Rechenzentren in der EU gespeichert." },
       { "term": "Auf deinen Haushalt beschränkt", "desc": "Nur die Menschen, die du einlädst, sehen sie." },
       { "term": "Nie verkauft, nie ausgewertet", "desc": "Niemals genutzt, um fremde Modelle zu trainieren." },
       { "term": "Keine Tracker von Dritten", "desc": "Deine Aktivität bleibt in deinem Haushalt und wird nie quer durchs Netz verfolgt." }
@@ -149,7 +149,7 @@
       },
       {
         "q": "Sind die Daten meiner Familie sicher?",
-        "a": "Ja. Vesta ist DSGVO-nativ, mit Datenspeicherung in der EU, ohne Tracking durch Dritte und ohne Verkauf deiner Daten. Die Daten deines Haushalts bleiben auf deinen Haushalt beschränkt, und du kannst sie jederzeit exportieren oder löschen."
+        "a": "Ja. Vesta ist DSGVO-nativ: Deine Daten werden in Rechenzentren in der EU gespeichert, ohne Tracking durch Dritte und ohne Verkauf deiner Daten. KI-Funktionen werden von OpenAI in den USA verarbeitet, auf Grundlage eines Auftragsverarbeitungsvertrags, und OpenAI verwendet deine Daten nicht, um seine Modelle zu trainieren. Die Daten deines Haushalts bleiben auf deinen Haushalt beschränkt, und du kannst sie jederzeit exportieren oder löschen."
       },
       {
         "q": "Was ist mit älteren Verwandten, die sich mit Technik schwertun?",
