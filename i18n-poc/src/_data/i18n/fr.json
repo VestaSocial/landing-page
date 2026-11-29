@@ -107,7 +107,7 @@
     "heading": "RGPD by design. <em class=\"text-accent not-italic\"><span class=\"italic\">Tes données, rien qu'à toi.</span></em>",
     "subline": "Vesta est indépendante, financée par la famille et construite pour durer.",
     "items": [
-      { "term": "Hébergement des données dans l'UE", "desc": "Les données de ta famille sont hébergées dans des centres de données de l'UE." },
+      { "term": "Données stockées dans l'UE", "desc": "Les données de ta famille sont stockées dans des centres de données de l'UE." },
       { "term": "Limité à ton foyer", "desc": "Seules les personnes que tu invites peuvent les voir." },
       { "term": "Jamais vendues ni exploitées", "desc": "Jamais utilisées pour entraîner les modèles d'un tiers." },
       { "term": "Aucun traceur tiers", "desc": "Ton activité reste dans ton foyer, jamais pistée à travers le web." }
@@ -149,7 +149,7 @@
       },
       {
         "q": "Les données de ma famille seront-elles en sécurité ?",
-        "a": "Oui. Vesta est nativement conforme au RGPD, avec un hébergement des données dans l'UE, aucun pistage par des tiers et aucune revente de tes données. Les données de ton foyer restent limitées à ton foyer, et tu peux les exporter ou les supprimer à tout moment."
+        "a": "Oui. Vesta est nativement conforme au RGPD : tes données sont stockées dans des centres de données de l'UE, sans pistage par des tiers et sans revente de tes données. Les fonctionnalités d'IA sont traitées par OpenAI aux États-Unis, dans le cadre d'un accord de traitement des données, et OpenAI n'utilise pas tes données pour entraîner ses modèles. Les données de ton foyer restent limitées à ton foyer, et tu peux les exporter ou les supprimer à tout moment."
       },
       {
         "q": "Et les proches âgés qui ne sont pas à l'aise avec la technologie ?",

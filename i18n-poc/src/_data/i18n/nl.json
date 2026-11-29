@@ -107,7 +107,7 @@
     "heading": "AVG by design. <em class=\"text-accent not-italic\"><span class=\"italic\">Jouw data, alleen van jou.</span></em>",
     "subline": "Vesta is onafhankelijk, gefinancierd door de familie en gebouwd voor de lange termijn.",
     "items": [
-      { "term": "EU-dataopslag", "desc": "De gegevens van je gezin staan in datacenters in de EU." },
+      { "term": "Opgeslagen in de EU", "desc": "De gegevens van je gezin worden opgeslagen in datacenters in de EU." },
       { "term": "Beperkt tot je huishouden", "desc": "Alleen de mensen die jij uitnodigt kunnen het zien." },
       { "term": "Nooit verkocht of gedolven", "desc": "Nooit gebruikt om de modellen van een ander te trainen." },
       { "term": "Geen trackers van derden", "desc": "Je activiteit blijft binnen je huishouden en wordt nooit over het web gevolgd." }
@@ -149,7 +149,7 @@
       },
       {
         "q": "Zijn de gegevens van mijn gezin veilig?",
-        "a": "Ja. Vesta is AVG-native, met dataopslag in de EU, geen tracking door derden en geen verkoop van je gegevens. De gegevens van je huishouden blijven beperkt tot je huishouden, en je kunt ze op elk moment exporteren of verwijderen."
+        "a": "Ja. Vesta is AVG-native: je gegevens worden opgeslagen in datacenters in de EU, zonder tracking door derden en zonder verkoop van je gegevens. AI-functies worden verwerkt door OpenAI in de VS, onder een verwerkersovereenkomst, en OpenAI gebruikt je gegevens niet om zijn modellen te trainen. De gegevens van je huishouden blijven beperkt tot je huishouden, en je kunt ze op elk moment exporteren of verwijderen."
       },
       {
         "q": "Hoe zit het met oudere familieleden die niet handig zijn met techniek?",
