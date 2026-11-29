@@ -1,4 +1,26 @@
+const path = require("path");
+const autoprefixer = require("autoprefixer");
+const postcss = require("postcss");
+const tailwindcss = require("tailwindcss");
+
 module.exports = function (eleventyConfig) {
+  // Tailwind, compiled at build time from src/styles.css to /styles.css so
+  // pages don't load it from a third-party CDN (which would hand every
+  // visitor's IP address to that CDN). Runs on `eleventy` and `--serve` alike.
+  // Autoprefixer adds the vendor prefixes the CDN build added, e.g.
+  // -webkit-backdrop-filter for the header blur on older Safari.
+  const tailwindConfig = path.join(__dirname, "tailwind.config.js");
+  eleventyConfig.addTemplateFormats("css");
+  eleventyConfig.addExtension("css", {
+    outputFileExtension: "css",
+    compile: (inputContent, inputPath) => async () => {
+      const result = await postcss([tailwindcss({ config: tailwindConfig }), autoprefixer])
+        .process(inputContent, { from: inputPath });
+      return result.css;
+    },
+  });
+  eleventyConfig.addWatchTarget(tailwindConfig);
+
   // Static assets — copied to the output root so absolute paths (/tree.svg,
   // /favicon.svg) resolve the same for every locale (/, /nl/, ...).
   eleventyConfig.addPassthroughCopy({ "src/tree.svg": "tree.svg" });
