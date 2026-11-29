@@ -134,6 +134,51 @@
       border-top: 1px solid #d8cfbe;
       margin: 3rem 0;
     }
+    .article-body h2[id] { scroll-margin-top: 6rem; }
+    /* Tables (the privacy policy's AI table): hairline rules, smaller type.
+       On narrow screens each row stacks into a block: first cell bold, second
+       cell a muted italic line, the rest as body text. */
+    .article-body table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      font-size: 0.9375rem;
+      line-height: 1.6;
+    }
+    .article-body th,
+    .article-body td {
+      text-align: left;
+      vertical-align: top;
+      padding: 0.75rem 0.75rem 0.75rem 0;
+      border-bottom: 1px solid #d8cfbe;
+    }
+    .article-body th {
+      color: #1f1a14;
+      font-weight: 600;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-bottom-color: #3a3127;
+    }
+    .article-body td:first-child { width: 28%; }
+    .article-body td:nth-child(2) { width: 22%; }
+    @media (max-width: 639px) {
+      .article-body table,
+      .article-body tbody,
+      .article-body tr,
+      .article-body td { display: block; width: auto; }
+      .article-body thead { display: none; }
+      .article-body tr { padding: 1rem 0; border-bottom: 1px solid #d8cfbe; }
+      .article-body tr:first-child { border-top: 1px solid #3a3127; }
+      .article-body td { padding: 0; border: none; }
+      .article-body td:first-child { width: auto; color: #1f1a14; }
+      .article-body td:nth-child(2) {
+        width: auto;
+        color: #8a8175;
+        font-style: italic;
+        margin: 0.15rem 0 0.4rem;
+      }
+    }
   </style>
 </head>
 
