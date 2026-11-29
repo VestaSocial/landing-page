@@ -24,35 +24,6 @@
     href="https://fonts.bunny.net/css?family=newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,300;1,6..72,400;1,6..72,500;1,6..72,600&display=swap"
   />
 
-  <!-- Tailwind via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            cream:    '#f4efe6',
-            paper2:   '#ede6d8',
-            rule:     '#d8cfbe',
-            ink:      '#1f1a14',
-            ink2:     '#3a3127',
-            muted:    '#8a8175',
-            accent:   '#7a3a1d',
-            'accent-light': '#e6a880'
-          },
-          fontFamily: {
-            serif: ['Newsreader', 'ui-serif', 'Georgia', 'Cambria', 'Times New Roman', 'serif'],
-            sans:  ['Newsreader', 'ui-serif', 'Georgia', 'Cambria', 'Times New Roman', 'serif']
-          },
-          letterSpacing: {
-            'editorial-eyebrow': '0.22em',
-            'editorial-mono': '0.18em'
-          }
-        }
-      }
-    }
-  </script>
-
   <style>
     html { scroll-behavior: smooth; }
     body {
@@ -180,6 +151,9 @@
       }
     }
   </style>
+  <!-- Tailwind, compiled at build time (see .eleventy.js). Linked last so its
+       utilities win ties with the styles above, as the old CDN build did. -->
+  <link rel="stylesheet" href="/styles.css" />
 </head>
 
 <body class="bg-cream text-ink font-serif antialiased">
