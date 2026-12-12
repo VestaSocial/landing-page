@@ -3,7 +3,7 @@ layout: layouts/page.njk
 permalink: /privacy/
 title: "Privacy Policy"
 description: "How Vesta collects, uses, and protects your family's data — and the choices and rights you have."
-updated: "29 November 2026"
+updated: "12 December 2026"
 ---
 Vesta helps families carry the mental load together — a shared calendar, tasks, household coordination, and reminders. Keeping your family's information private is central to how we build. This policy explains what we collect, why, who we share it with, where it's stored, and the choices and rights you have.
 
@@ -23,7 +23,7 @@ In this policy, "Vesta", "we", and "us" refer to the team that operates the Vest
 
 **Connected Google Calendar.** Only if you choose to connect it — see [Google Calendar](#google-calendar-optional) below.
 
-**Content you give AI features.** When you add a task or an event by typing a sentence — for example "dentist Tuesday 3pm" — we keep what you typed and the AI's answer. Some features, such as schedule insights, also use details of your schedule and household. See [How Vesta uses AI](#how-vesta-uses-ai) for what each feature sends to our AI provider and what we keep.
+**Content you give AI features.** When you add a task or an event by typing a sentence — for example "dentist Tuesday 3pm" — we keep what you typed and the AI's answer. The prompt bar and "telling Vesta what you eat" send what you type to our AI provider without keeping it. Recipes you save are kept for your household, with any translations of them. Some features, such as schedule insights, also use details of your schedule and household. See [How Vesta uses AI](#how-vesta-uses-ai) for what each feature sends to our AI provider and what we keep.
 
 **Usage information.** Basic events about how features are used within the app, which help us understand what's working and improve Vesta. We keep this in our own database; we do not use third-party analytics trackers.
 
@@ -33,7 +33,7 @@ In this policy, "Vesta", "we", and "us" refer to the team that operates the Vest
 
 - To provide and operate Vesta — your calendar, tasks, household coordination, and reminders.
 - To send the notifications you've asked for, such as reminders, a daily digest, and activity in your households.
-- To power AI features that turn your words into structured tasks and events and surface helpful scheduling insights.
+- To power AI features that turn your words into structured tasks, events and meals, surface helpful scheduling insights, and read a recipe in your language.
 - To keep the service secure, prevent abuse, fix problems, and improve features.
 - To communicate with you about the service, such as important changes or support.
 
@@ -71,21 +71,24 @@ Some Vesta features use an AI model to understand what you type or to word a sug
 |---|---|---|
 | **Adding a task by typing a sentence** | When you use it | The sentence you typed, your household members' names as shown in Vesta and their roles (admin, adult or child), your time zone and the current time, and internal random identifiers for each member |
 | **Adding an event by typing a sentence** | When you use it | The same as for tasks |
+| **The prompt bar** (typing a sentence to add a task, an event or something to your grocery list) | When you use it | The sentence you typed, the current date and time, your time zone and the dates of the next two weeks, and the name of each household you belong to with the names of its members as shown in Vesta (children and profiles without a login included), each with an internal random label. Not their roles, birthdays or identifiers |
 | **Schedule insights** (for example "Swimming clashes with the dentist on Tuesday") | When your schedule shows insights | The titles, dates and types of the events the insight is about, **including events imported from Google Calendar**, your language, your time zone and the current time, and internal random identifiers for those events, your household and, for a birthday, that member. For an upcoming birthday, that's the person's name and the birthday's date this year, never the year of birth. If the AI isn't available, Vesta words the insight itself |
-| **Suggesting who an event is for** | Only once we switch it on; it isn't on today | The titles, locations and types of events, with your household members' names, roles and relationships (such as "parent of"). Never descriptions, who's attending or dates of birth. Events imported from Google Calendar are not included unless we tell you otherwise first |
-| **Sorting your grocery list into aisles** | When it's released: only for items Vesta's own word list doesn't recognise | The item's text and its language. Household members' names in the text are replaced before sending. Other names you type (a friend, "Oma") are sent as written |
+| **Suggesting who an event is for** | Automatically, in the background, for events set to Everyone in households with more than one member | The titles, locations and types of events, with your household members' names, roles and relationships (such as "parent of"). Never descriptions, who's attending or dates of birth. Events imported from Google Calendar are included only when the person who connected that Google account has agreed to it in Vesta |
+| **Sorting your grocery list into aisles** | Automatically, when you add an item Vesta's own word list doesn't recognise | The item's text and its language. Household members' names in the text are replaced before sending. Other names you type (a friend, "Oma") are sent as written |
+| **Telling Vesta what you eat** (the "or tell us" box when you set up Our meals) | When an adult in your household uses it | The text you typed (up to 1,000 characters) and your app's language. Household members' names (children and profiles without a login included) are replaced before sending. Other names, and anything else you type, are sent as written, so type only what your family eats |
+| **Reading a recipe in your language** | When someone in your household taps it on a recipe. Any member can, children included. Vesta tells you first (on iPhone it asks you once) | The recipe's title, each ingredient's name, preparation and heading, and each step, with the language it's written in and the language to read it in. Amounts and units aren't sent. Household members' names (children and profiles without a login included) are replaced before sending and put back in the answer. Other names in the recipe (a friend, "Oma") are sent as written |
 
-**What we never send:** your password or sign-in details, or your phone's location. We don't send your email address either, unless it's the name Vesta shows for you: when Google or Apple doesn't share your name at sign-up, Vesta shows your email address (or the part before the @) until you change it.
+**What we never send:** your password or sign-in details, or your phone's location. We don't send your email address either, unless it's the name Vesta shows for you: when Google or Apple doesn't share your name at sign-up, Vesta shows your email address (or the part before the @) until you change it. Your household's food profiles, allergies and dislikes are never sent by any feature.
 
 **What OpenAI does with it:** OpenAI uses the data only to give Vesta its answer. It doesn't use it to train its models. It may keep it for up to 30 days to detect abuse, then deletes it.
 
 **Where it's processed:** in the United States. Transfers outside the European Economic Area are covered by the European Commission's standard contractual clauses in OpenAI's data processing agreement.
 
-**What Vesta keeps:** each time you add a task or an event by typing a sentence, Vesta keeps what you typed and the AI's answer, whether or not you save the result, so we can see how well the feature works. The grocery list doesn't keep what you type in its history for this purpose: it records only the item's length, language and the result. So it doesn't ask twice, it remembers each item's aisle for your household, by a simplified form of the item's name. It keeps the AI's answer for up to 90 days, and a correction someone in your household makes until it's changed.
+**What Vesta keeps:** each time you add a task or an event by typing a sentence in its form, Vesta keeps what you typed and the AI's answer, whether or not you save the result, so we can see how well the feature works. The prompt bar doesn't: it records which kind of answer you got and what you did with it, never what you typed (a task, an event or a grocery item you save is kept like any other). "Telling Vesta what you eat" keeps only the text's length, its language and what you did with the draft. For each event it looks at, "suggesting who an event is for" keeps its guess (who it thinks the event is for, and how sure it is) and what someone did with it. The grocery list doesn't keep what you type in its history for this purpose: it records only the item's length, language and the result. So it doesn't ask twice, it remembers each item's aisle for your household, by a simplified form of the item's name. It keeps the AI's answer for up to 90 days, and a correction someone in your household makes until it's changed. A recipe translation is kept with the recipe, for each language someone asked for, and made again when the recipe changes. It can contain a household member's name where the recipe used it, so it is deleted when the recipe leaves your household's recipes, when anyone in the household deletes their account or a profile is deleted (it is made again if someone asks), and after a household is deleted.
 
-**Children's information:** household members who are children are included like everyone else: their name as shown in Vesta, their role, an internal random identifier, their relationships when we suggest who an event is for, and the birthday's date for an upcoming-birthday insight. Their year of birth is never sent. What you type, and event titles, may also mention a child.
+**Children's information:** household members who are children are included like everyone else: their name as shown in Vesta, their role, an internal random identifier, their relationships when we suggest who an event is for, and the birthday's date for an upcoming-birthday insight. Their year of birth is never sent. The prompt bar sends every member's name as shown, children's too. Anyone in the household, children included, can ask for a recipe to be translated; only the recipe's words are sent, with household names replaced like everyone else's. What you type, and event titles, may also mention a child.
 
-**When it runs:** the typed-sentence features run only when you use them, and you can always add tasks and events without them. Schedule insights and grocery sorting run automatically, without anyone asking.
+**When it runs:** the typed-sentence features, the prompt bar, "telling Vesta what you eat" and reading a recipe in your language run only when you use them, and you can always add tasks, events and meals, and read a recipe as it was written, without them. Schedule insights, grocery sorting and suggesting who an event is for run automatically, without anyone asking.
 
 ## Children
 
