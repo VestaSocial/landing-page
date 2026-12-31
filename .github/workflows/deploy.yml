@@ -35,6 +35,9 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: i18n-poc/_site
+          # Without this the action drops dot-folders, and with them
+          # /.well-known/assetlinks.json (Android App Links).
+          include-hidden-files: true
 
   deploy:
     needs: build

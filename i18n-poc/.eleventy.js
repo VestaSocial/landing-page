@@ -31,6 +31,12 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
 
+  // /.well-known/assetlinks.json: the Android App Links proof for
+  // social.vesta. Kept in src/well-known (no leading dot) so nothing skips it,
+  // and published at /.well-known/. The deploy workflow must upload hidden
+  // files (include-hidden-files), or this folder never reaches GitHub Pages.
+  eleventyConfig.addPassthroughCopy({ "src/well-known": ".well-known" });
+
   // Give every Markdown heading an id, so in-page links such as the privacy
   // policy's "#how-vesta-uses-ai" resolve. "Google Calendar (optional)" →
   // "google-calendar-optional". Repeats on one page get "-2", "-3", ...

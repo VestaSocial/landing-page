@@ -1,0 +1,51 @@
+---
+permalink: /app/calendars/result.html
+eleventyExcludeFromCollections: true
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Back to Vesta</title>
+  <!-- Return page of the calendar sign-in (SPEC-036). The Android app claims
+       this URL as a verified App Link; this page shows only when the app did
+       not open. Kept bare on purpose: no analytics, no third-party scripts,
+       no web fonts. GitHub Pages cannot set response headers, so the referrer
+       policy is a meta tag. -->
+  <meta name="referrer" content="no-referrer" />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#7a3a1d" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+
+<body class="bg-cream text-ink font-serif antialiased">
+  <main class="max-w-2xl mx-auto px-6 sm:px-10 py-24 sm:py-32">
+    <p class="font-serif italic text-2xl text-ink tracking-tight mb-10">Vesta</p>
+    <h1 class="font-serif text-3xl sm:text-4xl text-ink font-normal leading-tight tracking-tight mb-8">
+      You can go back to Vesta now.
+    </h1>
+    <p>
+      <a id="back" href="#" style="display:none" class="inline-block rounded-full bg-accent px-7 py-3 text-cream text-base hover:bg-ink transition">Back to Vesta</a>
+    </p>
+  </main>
+
+  <script>
+    (function () {
+      // Keep the code in memory only, then drop it from the address bar and history.
+      var search = location.search;
+      history.replaceState(null, "", location.pathname);
+
+      // The button re-opens the app straight through an Android intent. It never
+      // points back at this page, so it cannot loop. Other platforms get the text only.
+      if (!/Android/i.test(navigator.userAgent)) return;
+      var back = document.getElementById("back");
+      back.href =
+        "intent://vesta.social/app/calendars/result" + search +
+        "#Intent;scheme=https;package=social.vesta;end";
+      back.style.display = "";
+    })();
+  </script>
+</body>
+</html>
