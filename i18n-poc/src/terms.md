@@ -3,7 +3,7 @@ layout: layouts/page.njk
 permalink: /terms/
 title: "Terms of Service"
 description: "The terms that govern your use of the Vesta app and website."
-updated: "30 August 2026"
+updated: "31 December 2026"
 ---
 These Terms of Service ("Terms") govern your use of the Vesta app and the vesta.social website ("Vesta", "the service"), operated by the team behind Vesta ("we", "us"). By creating an account or using Vesta, you agree to these Terms. If you do not agree, please do not use Vesta.
 
@@ -15,7 +15,7 @@ You must be at least 18 (or the age of majority where you live) and able to ente
 
 ## Your account
 
-You sign in with Google. You are responsible for keeping access to your Google account secure and for activity that happens under your Vesta account. Please keep your information accurate, and tell us at [hello@vesta.social](mailto:hello@vesta.social) if you suspect unauthorised use.
+You sign in with Google, with Apple, or with your email address and a password. You are responsible for keeping access to your Google or Apple account, your email account and your password secure, and for activity that happens under your Vesta account. Please keep your information accurate, and tell us at [hello@vesta.social](mailto:hello@vesta.social) if you suspect unauthorised use.
 
 ## Using Vesta responsibly
 
@@ -41,7 +41,7 @@ Vesta uses AI to turn what you type into suggested tasks and events and to surfa
 
 ## Third-party services
 
-Vesta works with third-party services — including Google (sign-in, notifications, and optional Calendar sync) and OpenAI (AI features). Your use of those integrations is also subject to the relevant third party's own terms, and we are not responsible for third-party services.
+Vesta works with third-party services — including Google (sign-in, notifications, and optional Calendar sync), Apple (sign-in), Resend (account emails) and OpenAI (AI features). Your use of those integrations is also subject to the relevant third party's own terms, and we are not responsible for third-party services.
 
 ## Availability, changes, and early access
 
