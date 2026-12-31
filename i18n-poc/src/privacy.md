@@ -3,7 +3,7 @@ layout: layouts/page.njk
 permalink: /privacy/
 title: "Privacy Policy"
 description: "How Vesta collects, uses, and protects your family's data — and the choices and rights you have."
-updated: "17 December 2026"
+updated: "31 December 2026"
 ---
 Vesta helps families carry the mental load together — a shared calendar, tasks, household coordination, and reminders. Keeping your family's information private is central to how we build. This policy explains what we collect, why, who we share it with, where it's stored, and the choices and rights you have.
 
@@ -12,6 +12,10 @@ In this policy, "Vesta", "we", and "us" refer to the team that operates the Vest
 ## Information we collect
 
 **Account and profile.** When you sign in with Google, we receive your Google account identifier, name, email address, and profile picture, and use them to create your Vesta account. We never see or store your Google password.
+
+**Sign in with Apple.** When you sign in with Apple, we receive your Apple account identifier and the email address Apple gives us, which is either your own or, if you choose "Hide My Email", a private address that Apple forwards to you. The first time you sign in, Apple may also give us your name. We never see or store your Apple ID password.
+
+**Email and password.** If you create an account with your email address and a password, we store your email address and a protected form of your password: a one-way hash that no one, including us, can turn back into your password. We email you a code to confirm the address is yours, and again when you reset or add a password.
 
 **Family and household information.** The people, households, and relationships you add — including "managed profiles" you create for family members (such as children) who don't have their own account. This can include names, roles, birthdays, and relationship labels you enter.
 
@@ -51,6 +55,8 @@ We do **not** sell your personal data, and we do not share it for advertising. T
 
 - **DigitalOcean** — cloud hosting and databases. Your data is stored in the **European Union** (Amsterdam).
 - **Google** — sign-in (verifying your Google identity) and Firebase Cloud Messaging (delivering push notifications), and — only if you connect it — the Google Calendar API.
+- **Apple** — Sign in with Apple (verifying your Apple identity), and forwarding our emails to you if you chose "Hide My Email".
+- **Resend** — sends Vesta's account emails, such as confirmation codes, password-reset codes and security notices. It receives your email address and the message. Emails are sent from its EU region (Ireland), but Resend is a US company and may also process them in the **United States**, under its data processing agreement, the EU–US Data Privacy Framework and the European Commission's standard contractual clauses. We don't use its open or click tracking.
 - **OpenAI** — our AI provider. It processes the data our AI features send as our processor under a data processing agreement (for people in the European Economic Area, with OpenAI Ireland Ltd), in the **United States**. See [How Vesta uses AI](#how-vesta-uses-ai).
 
 We may also disclose information where required by law, or where necessary to protect the rights, safety, and security of our users and the service.
@@ -100,11 +106,11 @@ Vesta is designed for adults — parents and caregivers coordinating family life
 
 ## Where your data is stored and how we protect it
 
-Vesta's own data is hosted in the **European Union** (DigitalOcean, Amsterdam). AI processing is the exception: what our AI features send is processed by OpenAI in the **United States**, under the European Commission's standard contractual clauses in OpenAI's data processing agreement. There's no EU data residency for AI processing yet — see [How Vesta uses AI](#how-vesta-uses-ai). We protect your data with encryption in transit (HTTPS) and at rest, access controls, and additional encryption for particularly sensitive items such as your Google Calendar authorization. No system is perfectly secure, but we work to safeguard your information and to limit what we collect to what the app actually needs.
+Vesta's own data is hosted in the **European Union** (DigitalOcean, Amsterdam). AI processing is the exception: what our AI features send is processed by OpenAI in the **United States**, under the European Commission's standard contractual clauses in OpenAI's data processing agreement. There's no EU data residency for AI processing yet — see [How Vesta uses AI](#how-vesta-uses-ai). Account emails are the other exception: Resend sends them from Ireland but may also process them in the United States, as described [above](#who-we-share-information-with). We protect your data with encryption in transit (HTTPS) and at rest, access controls, and additional encryption for particularly sensitive items such as your Google Calendar authorization. No system is perfectly secure, but we work to safeguard your information and to limit what we collect to what the app actually needs.
 
 ## How long we keep it
 
-We keep your account and family data for as long as your account is active. Notifications are automatically purged after a limited period. What we keep from AI features, including the sentences you type to add tasks and events, is described in [How Vesta uses AI](#how-vesta-uses-ai). When you delete your account, we delete your personal data, except where we are required to retain certain records by law. You can ask us to delete your data at any time.
+We keep your account and family data for as long as your account is active. Notifications are automatically purged after a limited period. Sign-in and reset codes stop working after 15 minutes. An unconfirmed sign-up, and the email address it holds, is deleted after 24 hours. What we keep from AI features, including the sentences you type to add tasks and events, is described in [How Vesta uses AI](#how-vesta-uses-ai). When you delete your account, we delete your personal data, except where we are required to retain certain records by law. You can ask us to delete your data at any time.
 
 A record that someone is taking or collecting a child, or that a child is fine on their own, is kept only until the event has passed (and for up to seven days after). For an event that repeats with no end date, it is kept as long as the event is. It is deleted sooner if the event is deleted or the household is deleted, or if the child or the adult it names leaves the household or deletes their account. It is visible only to the household the event belongs to, and only admins and adults can set it. The setting that an event needs a grown-up is kept with the event.
 
