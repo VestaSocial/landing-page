@@ -41,7 +41,7 @@ Vesta uses AI to turn what you type into suggested tasks and events and to surfa
 
 ## Third-party services
 
-Vesta works with third-party services — including Google (sign-in, notifications, and optional Calendar sync), Apple (sign-in), Resend (account emails) and OpenAI (AI features). Your use of those integrations is also subject to the relevant third party's own terms, and we are not responsible for third-party services.
+Vesta works with third-party services — including Google (sign-in, notifications, and optional Calendar sync), Microsoft (optional Outlook calendar sync), Apple (sign-in), Resend (account emails) and OpenAI (AI features). Your use of those integrations is also subject to the relevant third party's own terms, and we are not responsible for third-party services.
 
 ## Availability, changes, and early access
 

@@ -3,7 +3,7 @@ layout: layouts/page.njk
 permalink: /delete-account/
 title: "Delete your account"
 description: "How to delete your Vesta account and the data associated with it."
-updated: "13 December 2026"
+updated: "31 December 2026"
 ---
 You can delete your Vesta account and the personal data associated with it yourself in the app, or ask us to do it for you.
 
@@ -21,7 +21,7 @@ When your account is deleted, we remove your personal data from Vesta, including
 - the households where you were the last account holder, with everything in them: events, tasks, notes, budget entries, grocery lists and meal plans;
 - managed profiles (for example, a child's profile) that no longer belong to any household;
 - your notifications and device tokens; and
-- any Google Calendar connection and the authorization stored for it.
+- any connected calendar (Google Calendar or Microsoft Outlook), the authorization stored for it, and the events imported from it.
 
 ## Deleting a household
 
