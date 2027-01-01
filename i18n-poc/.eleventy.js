@@ -32,7 +32,9 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
 
   // /.well-known/assetlinks.json: the Android App Links proof for
-  // social.vesta. Kept in src/well-known (no leading dot) so nothing skips it,
+  // social.vesta. /.well-known/apple-app-site-association: the iOS one
+  // (webcredentials for password saving, Team ID 6FSS6BMK5S, SPEC-029 §29.12);
+  // no file extension, as Apple requires. Kept in src/well-known (no leading dot) so nothing skips it,
   // and published at /.well-known/. The deploy workflow must upload hidden
   // files (include-hidden-files), or this folder never reaches GitHub Pages.
   eleventyConfig.addPassthroughCopy({ "src/well-known": ".well-known" });
