@@ -23,7 +23,7 @@ In this policy, "Vesta", "we", and "us" refer to the team that operates the Vest
 
 **Household budget.** If you use the budget feature, the income, expenses, savings goals, and allowances you record.
 
-**Notifications and devices.** Your notification preferences, the in-app notifications we generate for you, and a device token for each device so we can deliver push notifications.
+**Notifications and devices.** Your notification preferences, the in-app notifications we generate for you, and a device token for each device so we can deliver push notifications. A push notification carries words from the notification itself, such as the title of a task or event or the name of a household member, so those words pass through the company that delivers it: Apple's push notification service for an iPhone, Google's Firebase Cloud Messaging for an Android phone. Your phone may show them on its lock screen, depending on its settings. We stop using a device's token when you sign out on that device or when Apple or Google tell us it no longer works, and we delete it when you delete your account.
 
 **Connected calendars.** Only if you choose to connect one — Google Calendar, Microsoft Outlook, or several. See [Google Calendar](#google-calendar-optional), [Microsoft Outlook](#microsoft-outlook-optional) and [More than one calendar](#more-than-one-calendar) below.
 
@@ -54,8 +54,8 @@ Where the GDPR or UK GDPR applies, we rely on:
 We do **not** sell your personal data, and we do not share it for advertising. To run Vesta, we rely on a small set of trusted service providers ("sub-processors"):
 
 - **DigitalOcean** — cloud hosting and databases. Your data is stored in the **European Union** (Amsterdam).
-- **Google** — sign-in (verifying your Google identity) and Firebase Cloud Messaging (delivering push notifications), and — only if you connect it — the Google Calendar API.
-- **Apple** — Sign in with Apple (verifying your Apple identity), and forwarding our emails to you if you chose "Hide My Email".
+- **Google** — sign-in (verifying your Google identity) and Firebase Cloud Messaging (delivering push notifications to Android phones), and — only if you connect it — the Google Calendar API.
+- **Apple** — Sign in with Apple (verifying your Apple identity), forwarding our emails to you if you chose "Hide My Email", and, for iPhones, delivering push notifications through Apple's push notification service, which receives your device token and the words of the notification.
 - **Microsoft** — only if you connect an Outlook calendar: confirming which Microsoft account it is, and reading and writing your calendar through Microsoft's calendar service, as described in [Microsoft Outlook](#microsoft-outlook-optional).
 - **Resend** — sends Vesta's account emails, such as confirmation codes, password-reset codes and security notices. It receives your email address and the message. Emails are sent from its EU region (Ireland), but Resend is a US company and may also process them in the **United States**, under its data processing agreement, the EU–US Data Privacy Framework and the European Commission's standard contractual clauses. We don't use its open or click tracking.
 - **OpenAI** — our AI provider. It processes the data our AI features send as our processor under a data processing agreement (for people in the European Economic Area, with OpenAI Ireland Ltd), in the **United States**. See [How Vesta uses AI](#how-vesta-uses-ai).
@@ -127,7 +127,7 @@ Vesta is designed for adults — parents and caregivers coordinating family life
 
 ## Where your data is stored and how we protect it
 
-Vesta's own data is hosted in the **European Union** (DigitalOcean, Amsterdam). AI processing is the exception: what our AI features send is processed by OpenAI in the **United States**, under the European Commission's standard contractual clauses in OpenAI's data processing agreement. There's no EU data residency for AI processing yet — see [How Vesta uses AI](#how-vesta-uses-ai). Account emails are the other exception: Resend sends them from Ireland but may also process them in the United States, as described [above](#who-we-share-information-with). We protect your data with encryption in transit (HTTPS) and at rest, access controls, and additional encryption for particularly sensitive items such as your Google or Microsoft calendar authorization. No system is perfectly secure, but we work to safeguard your information and to limit what we collect to what the app actually needs.
+Vesta's own data is hosted in the **European Union** (DigitalOcean, Amsterdam). AI processing is one exception: what our AI features send is processed by OpenAI in the **United States**, under the European Commission's standard contractual clauses in OpenAI's data processing agreement. There's no EU data residency for AI processing yet — see [How Vesta uses AI](#how-vesta-uses-ai). Account emails are another exception: Resend sends them from Ireland but may also process them in the United States, as described [above](#who-we-share-information-with). Push notifications are one more: Apple delivers them to iPhones and Google to Android phones, and either may process them outside the European Economic Area, including in the United States. We protect your data with encryption in transit (HTTPS) and at rest, access controls, and additional encryption for particularly sensitive items such as your Google or Microsoft calendar authorization. No system is perfectly secure, but we work to safeguard your information and to limit what we collect to what the app actually needs.
 
 ## How long we keep it
 
